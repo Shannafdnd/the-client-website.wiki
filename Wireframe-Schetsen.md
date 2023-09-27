@@ -1,0 +1,1 @@
+Hier onder volgen een aantal wireframe schetsen over hoe wij de website voor ons gaan zien.
