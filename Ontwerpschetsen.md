@@ -1,4 +1,5 @@
 # LoFi Schetsen
+Bij LoFi schetsen houd je alles simpel en snel. Om een idee te kunnen uitleggen zonder er teveel tijd aan te besteden.
 ![Image](https://github.com/Shannafdnd/the-client-website/assets/144010858/36eefeff-e698-4a47-b9d7-b9fd9094b2b2)
 ![Image (1)](https://github.com/Shannafdnd/the-client-website/assets/144010858/9d1825e0-66e8-4fbb-b060-d2d9a7475e6f)
 ![Media (1)](https://github.com/Shannafdnd/the-client-website/assets/144010858/be00f8cf-4cd3-4f8c-91a5-2aaff6360748)
