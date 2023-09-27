@@ -6,7 +6,7 @@ Bij LoFi schetsen houd je alles simpel en snel, om een idee te kunnen uitleggen 
 ![Media (1)](https://github.com/Shannafdnd/the-client-website/assets/144010858/be00f8cf-4cd3-4f8c-91a5-2aaff6360748)
 
 # Hifi Schetsen
-Bij HiFi schetsen ga je meer in op detail. Zodat je een duidelijk beeld kan vormen over hoe het resultaat eruit moet komen te zien. 
+Bij HiFi schetsen ga je meer in op detail. Zodat je een duidelijk beeld kan vormen over hoe het resultaat eruit moet komen te zien. Zulk soort schetsen moet je kunnen aflezen zonder hulp van degene die het heeft gemaakt.
 
 ![Image (2)](https://github.com/Shannafdnd/the-client-website/assets/144010858/60f422c5-115c-4ede-9426-9ebe9870c59c)
 ![Media](https://github.com/Shannafdnd/the-client-website/assets/144010858/99288714-6a97-43a7-ab33-437ca50502ba)
