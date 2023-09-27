@@ -1,1 +1,1 @@
-In deze wiki staan de @Debriefing OBA en de @Wireframe Schetsen.
+# In deze wiki staan de Debriefing voor de OBA en de Wireframe Schetsen.
