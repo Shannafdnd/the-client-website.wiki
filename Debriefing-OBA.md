@@ -1,7 +1,7 @@
 **Debriefing OBA**
 
 **Openbare Bibliotheek Amsterdam (OBA) **
-**Product Owner:**
+**Product Owner: **
 
 Mark Vos 
 E-mailadres: [m.vos@oba.nl](mailto:m.vos@oba.nl) 
