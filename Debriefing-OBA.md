@@ -1,8 +1,6 @@
-**Debriefing OBA**
-
-**Openbare Bibliotheek Amsterdam (OBA) **
-**Product Owner: **
-
+Debriefing OBA  
+Openbare Bibliotheek Amsterdam (OBA) 
+Product Owner:  
 Mark Vos 
 E-mailadres: [m.vos@oba.nl](mailto:m.vos@oba.nl) 
 Telefoonnummer: 06 345 004 14  
