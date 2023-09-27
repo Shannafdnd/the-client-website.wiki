@@ -1,1 +1,1 @@
-In deze wiki staan de [debriefing voor de OBA](https://github.com/Shannafdnd/the-client-website/wiki/Debriefing-OBA) en de [wireframe schetsen](https://github.com/Shannafdnd/the-client-website/wiki/Wireframe-Schetsen) ter inspiratie.
+In deze wiki staan de [debriefing voor de OBA](https://github.com/Shannafdnd/the-client-website/wiki/Debriefing-OBA) en de [ontwerpschetsen](https://github.com/Shannafdnd/the-client-website/wiki/Ontwerpschetsen) ter inspiratie.
