@@ -5,7 +5,7 @@
 
 # Hifi Schetsen
 ![Image (2)](https://github.com/Shannafdnd/the-client-website/assets/144010858/60f422c5-115c-4ede-9426-9ebe9870c59c)
-![Media](https://github.com/Shannafdnd/the-client-website/assets/144010858/1344a722-6917-4ce8-a47f-39b0084241b8)
+![Media](https://github.com/Shannafdnd/the-client-website/assets/144010858/99288714-6a97-43a7-ab33-437ca50502ba)
 ![Geselecteerde foto (1)](https://github.com/Shannafdnd/the-client-website/assets/144010858/838066be-9015-4eba-8d13-60aafe50f513)
 
 # Breakdown Schets
