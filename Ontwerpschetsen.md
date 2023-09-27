@@ -12,5 +12,6 @@ Bij HiFi schetsen ga je meer in op detail. Zodat je een duidelijk beeld kan vorm
 ![Media](https://github.com/Shannafdnd/the-client-website/assets/144010858/99288714-6a97-43a7-ab33-437ca50502ba)
 ![Geselecteerde foto (1)](https://github.com/Shannafdnd/the-client-website/assets/144010858/838066be-9015-4eba-8d13-60aafe50f513)
 
-# Breakdown Schets
+# Breakdown Schetsen
+Dan als laatste, de breakdown schetsen. Hierin ga je ook gedetailleerd aan de slag, maar geef je gelijk aan welke elementen er gebruikt kunnen worden in je ontwerp. 
 ![Geselecteerde foto](https://github.com/Shannafdnd/the-client-website/assets/144010858/f389c27e-4335-4f2c-ab89-94bbf4510106)
